@@ -1,0 +1,79 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+}
+
+#hero {
+    background-image: url("https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQIQ7LQ599MzyISpG6BPmEXYuuauQwSGRC9423X31C5zguNPO-hljjb1RzlLQ5xQ7Mv0cUU1quab5XAprPFRQ_SOJo1xzU3y_1cSncdYw");
+    background-size: cover;
+    color: #F1FAEE;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+    
+h1  {
+    color: #F1FAEE;
+    background: #1D3557;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+h2 {
+    background: #457B9D;
+    color: #F1FAEE;
+    width: 400px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.activities-img {
+    width: 100px;
+    border-radius: 50%;
+}
+
+#activities {
+    background: #A8DADC;
+    padding: 20px;
+}
+
+#activities-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+p {
+    font-size: 14px;
+    width: 200px;
+    font-weight: bold;
+}
+
+#guide {
+    background: #1D3557;
+    display: flex;
+    width: 600px;
+    margin: 40px auto;
+    border-radius: 20px;
+    justify-content: space-around;
+    padding: 20px 0;
+    color: #F1FAEE;
+    border-bottom: 4px solid #E63946;
+}
+
+.guide-img {
+    width: 200px;
+    border-radius: 15px;
+    
+}
