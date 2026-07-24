@@ -9,71 +9,84 @@ DARK BLUE: #1D3557
 */
 
 body {
-    margin: 0;
-    text-align: center;
+	margin: 0;
+	text-align: center;
 }
 
 #hero {
-    background-image: url("https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQIQ7LQ599MzyISpG6BPmEXYuuauQwSGRC9423X31C5zguNPO-hljjb1RzlLQ5xQ7Mv0cUU1quab5XAprPFRQ_SOJo1xzU3y_1cSncdYw");
-    background-size: cover;
-    color: #F1FAEE;
-    height: 350px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+	background-image: url("images/shatin.jpg");
+	background-size: cover;
+	color: #f1faee;
+	height: 500px;
+	/* padding: 200px auto; */
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
 }
-    
-h1  {
-    color: #F1FAEE;
-    background: #1D3557;
-    border-radius: 10px;
-    padding: 20px;
+
+h1 {
+	color: #f1faee;
+	font-size: 3rem;
+	background: #1d3557;
+	border-radius: 10px;
+	padding: 20px;
 }
 
 h2 {
-    background: #457B9D;
-    color: #F1FAEE;
-    width: 400px;
-    border-radius: 10px;
-    padding: 10px;
+	background: #457b9d;
+	color: #f1faee;
+	font-size: 2rem;
+	border-radius: 10px;
+	padding: 10px;
+}
+
+.activities-place {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
 }
 
 .activities-img {
-    width: 100px;
-    border-radius: 50%;
+	width: 300px;
+	border-radius: 50%;
 }
 
 #activities {
-    background: #A8DADC;
-    padding: 20px;
+	background: #a8dadc;
+	padding: 20px;
 }
 
 #activities-container {
-    display: flex;
-    justify-content: space-around;
+	display: flex;
+	justify-content: space-around;
+	gap: 20px;
+}
+
+.activities-p1 {
+	margin-top: 30px;
 }
 
 p {
-    font-size: 14px;
-    width: 200px;
-    font-weight: bold;
+	font-size: 14px;
+	width: 200px;
+	font-weight: bold;
 }
 
 #guide {
-    background: #1D3557;
-    display: flex;
-    width: 600px;
-    margin: 40px auto;
-    border-radius: 20px;
-    justify-content: space-around;
-    padding: 20px 0;
-    color: #F1FAEE;
-    border-bottom: 4px solid #E63946;
+	background: #1d3557;
+	display: flex;
+	width: 600px;
+	margin: 40px auto;
+	border-radius: 20px;
+	justify-content: space-around;
+	padding: 20px 0;
+	color: #f1faee;
+	border-bottom: 4px solid #e63946;
 }
 
 .guide-img {
-    width: 200px;
-    border-radius: 15px;
-    
+	width: 200px;
+	border-radius: 15px;
 }
